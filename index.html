@@ -6,12 +6,12 @@
   <meta name="theme-color" content="#1f2224" />
   <title>Ev 3D — İç Mimari Planlama</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M4 15 16 5l12 10v12H4z' fill='%23c8643c'/><path d='M12 27v-8h8v8' fill='%23fff'/></svg>" />
-  <script type="module" crossorigin src="./assets/index-BA6b5gbD.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CvwP7yu7.css">
+  <script type="module" crossorigin src="./assets/index-exWwV980.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CmpRqvVx.css">
 </head>
 <body>
   <header id="topbar">
-    <div class="brand"><span class="logo">◧</span><div><b>Ev 3D</b><small id="projTitle">KİPTAŞ Yeşilpınar 3+1 · plan + video + fotoğraf</small></div></div>
+    <div class="brand"><span class="logo">◧</span><div><b><span class="bt">Ev 3D</span><select id="houseSel" class="housesel"></select></b><small id="projTitle">KİPTAŞ Yeşilpınar 3+1 · plan + video + fotoğraf</small></div></div>
     <nav class="modes" id="modes">
       <button data-mode="orbit" class="on" title="Serbest 3D inceleme (1)"><span class="lg">3D Plan</span><span class="sm">3D</span></button>
       <button data-mode="top" title="Kuş bakışı plan (2)"><span class="lg">Kuş bakışı</span><span class="sm">Plan</span></button>
@@ -32,7 +32,7 @@
   </header>
 
   <aside id="side">
-    <div class="sheethead mob"><b>Panel</b><button id="btnPanelClose" title="Kapat">✕</button></div>
+    <div class="sheethead mob"><b>Panel <select id="houseSel2" class="housesel"></select></b><button id="btnPanelClose" title="Kapat">✕</button></div>
     <div class="tabs" id="tabs">
       <button data-tab="olcu" class="on">Ölçüler</button>
       <button data-tab="mobilya">Mobilya</button>
